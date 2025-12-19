@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Heart Disease Prediction</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h2>Heart Disease Prediction System</h2>
+
+    <form action="/predict" method="post">
+        <input type="number" name="age" placeholder="Age" required>
+        <input type="number" name="sex" placeholder="Sex (1=Male, 0=Female)" required>
+        <input type="number" name="cp" placeholder="Chest Pain Type" required>
+        <input type="number" name="trestbps" placeholder="Blood Pressure" required>
+        <input type="number" name="chol" placeholder="Cholesterol" required>
+        <input type="number" name="thalach" placeholder="Max Heart Rate" required>
+        <input type="number" name="oldpeak" step="0.1" placeholder="Oldpeak" required>
+
+        <button type="submit">Predict</button>
+    </form>
+</body>
+</html>
